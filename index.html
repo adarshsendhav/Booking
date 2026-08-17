@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking.com | offical site</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div id="top-bar">
+            <div id="top-left">
+                <img src="./assets/booking.png" alt="Booking.com Logo">
+            </div>
+            <div id="top-right">
+                <p>INR</p>
+                <img src="./assets/india.png" alt="India Flag">
+                <i class="fa-regular fa-circle-question"></i>
+                <p>List your property</p>
+                <button>Register</button>
+                <button>Sign in</button>
+            </div>
+        </div>
+
+        <nav>
+            <!-- Navigation content -->
+            <ul>
+                <li>
+                    <i class="fa-solid fa-bed"></i>
+                    Stays
+                </li>
+                <li>
+                    <i class="fa-solid fa-plane"></i>
+                    Flights
+                </li>
+                <li>
+                    <i class="fa-solid fa-earth-americas"></i>
+                    Flights + Hotel
+                </li>
+                <li>
+                    <i class="fa-solid fa-taxi"></i>
+                    Car rental
+                </li>
+                <li>
+                    <i class="fa-solid fa-mountain-city"></i>
+                    Attractions
+                </li>
+                <li>
+
+                </li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Find your next stay</h1>
+            <p>Search for hotels, apartments, and more...</p>
+        </div>
+
+        <div id="input-contaniner">
+            <div class="input-fields">
+                <i class="fa-solid fa-bed"></i>
+                <span class="input-label">
+                    <label for="destination">Enter destination</label>
+                    <input type="text" name="destination" id="destination" placeholder="indore">
+                </span>
+                <i class="fa-solid fa-x"></i>
+            </div>
+
+            <div class="input-fields">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span class="input-label">
+                    <label for="dates">Select dates</label>
+                    <input type="text" name="dates" id="dates" placeholder="Check-in date — Check-out date">
+                </span>
+            </div>
+
+            <div class="input-fields">
+                <i class="fa-regular fa-user"></i>
+                <span class="input-label">
+                    <label for="occupancy"> Select occupancy</label>
+                    <input type="text" name="occupancy" id="occupancy" placeholder="2 adults · 0 children · 1 room">
+                </span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <button>Search</button>
+        </div>
+
+    </header>
+
+    <main>
+        <section id="offers">
+            <div id="check-container">
+                <input type="checkbox" name="" id="work">
+                <label for="work">I'm travelling for work</label>
+                <input type="checkbox" name="" id="search">
+                <label for="search">Add flightrs to my search</label>
+            </div>
+            <div id="off-pro">
+                <h2>Offers</h2>
+                <p>Promotions, deals and special offers for you</p>
+            </div>
+            <div id="gateways">
+                <div id="getaways-contetnt">
+                    <p id="p-1">Escape for less with our Getaway Deals</p>
+                    <h3>No catch. Just getaways.</h3>
+                    <p>At least 15% off select stays worldwide – just book and go.</p>
+                    <button type="button">Save with a Gateway deal</button>
+                </div>
+                <div id="getaways-img-cont">
+                    <img src="./assets/offer-img.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section id="trip">
+            <h2>Get inspired for your next trip</h2>
+            <!--first row-->
+            <div class="trip-container">
+                <h3>Heritage cuisine trails</h3>
+                <div class="trip-cards-cont">
+
+                    <div class="trip-row-container bg-img" id="trip-row-1">
+                        <h3>New Delhi</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-2">
+                        <h3>Chainnai</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-3">
+                        <h3>Hyderabad</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-4">
+                        <h3>Puducherry</h3>
+                        <p>india</p>
+                    </div>
+                    <button class="trip-arrow-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <!--second row-->
+            <div class="trip-container">
+                <h3>Hill stations and mountains</h3>
+                <div class="trip-cards-cont">
+
+                    <div class="trip-row-container bg-img" id="trip-row-5">
+                        <h3>otty</h3>
+                        <p>india</p>
+                    </div>  
+
+                    <div class="trip-row-container bg-img" id="trip-row-6">
+                        <h3>Lonavala</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-7">
+                        <h3>manali</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-8">
+                        <h3>mussoorie</h3>
+                        <p>india</p>
+                    </div>
+                    <button class="trip-arrow-btn">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            <!--third row-->
+            <div class="trip-container">
+                <h3>cities and cafes</h3>
+                <div class="trip-cards-cont">
+
+                    <div class="trip-row-container bg-img" id="trip-row-9">
+                        <h3>Bengaluru</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-10">
+                        <h3>Gurgaon</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-11">
+                        <h3>Pune</h3>
+                        <p>india</p>
+                    </div>
+
+                    <div class="trip-row-container bg-img" id="trip-row-12">
+                        <h3>Guwahati</h3>
+                        <p>india</p>
+                    </div>
+                    <button class="trip-arrow-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+         <button id="trip-more">See more <i class="fa-solid fa-angle-down"></i></button>
+
+        <section id="browse-property">
+            <h2>Browse by property type</h2>
+            <div id="browse-property-conatiuner">
+                <div class="browse-property-card">
+                    <img src="./assets/hotels.jpeg" alt="Hotels">
+                    <h3>Hotels</h3>
+                </div>
+                <div class="browse-property-card">
+                    <img src="./assets/Apartments.jpeg" alt="Apartments">
+                    <h3>Apartments</h3>
+                </div>
+                <div class="browse-property-card">
+                    <img src="./assets/Resorts.jpeg" alt="Resorts">
+                    <h3>Resorts</h3>
+                </div>
+                <div class="browse-property-card">
+                    <img src="./assets/Villas.jpeg" alt="Villas">
+                    <h3>Villas</h3>
+                </div>
+                 <i class="fa-solid fa-angle-right"></i>
+            </div>
+        </section>
+
+        
+          <section id="unique-properties">
+            <h2>Stay at our top unique properties</h2>
+            <p>From castles and villas to boats and igloos, we've got it all</p>
+            <!-- first row -->
+            <div class="unique-properties-row">
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span>Hotel</span>
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>₹ 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one2">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span>Hotel</span>
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>₹ 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one3">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span>Hotel</span>
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>₹ 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one4">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span>Hotel</span>
+                            <span>⭐⭐⭐⭐⭐👍</span>
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>₹ 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Deals for the weekend</h2>
+            <p>Save on stays for 14 August - 16 August</p>
+
+            <!-- second row -->
+            <div class="unique-properties-row">
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one5">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one6">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one7">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one8">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                            <span class="top-tag">Genius</span>
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from <span>Rs. 11,200</span>
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Homes guests love</h2>
+            <!-- third row -->
+            <div class="unique-properties-row">
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one9">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from 
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one10">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from 
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one11">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span> Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">
+                            staring from
+                            <strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="uni-prop-card">
+                    <div class="uni-props-card-img" id="prop-bg-one12">
+                        
+                    </div>
+                    <div class="uni-props-content">
+                        <div class="cont-top">
+                        </div>
+                        <h4>Neemarana's - Tijarta Fort Palace</h4>
+                        <p class="prop-location">Alwar, India</p>
+                        <div class="prop-rating">
+                            <p>8.7</p>
+                            <div class="prop-review">
+                                <span>Fabulous</span>
+                                <span>310 reviews</span>
+                            </div>
+                        </div>
+                        <div class="prop-bottom">staring from<strong>Rs. 9,878</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="travel">
+            <h2>Travel more, spend less</h2>
+            <div id="travel-container">
+                <div id="travel-container-contetnt">
+                    <h3>Sign in, save money</h3>
+                    <p>Save 10% or more at participating properties - just look for the blue Genius label</p>
+                    <button type="button" id="sign-btn">Sign in</button>
+                    <button type="button" id="reg-btn">Register</button>
+                </div>
+                <div id="travel-container-img">
+                    <img src="./assets/genius.png" alt="genius">
+                </div>
+            </div>
+        </section>
+
+        <section id="travellers">
+            <h2>Popular with travellers from India</h2>
+
+            <ul class="cities-ul">
+                <li id="first-city">Domestic Cities</li>
+                <li>International Cities</li>
+                <li>Regions</li>
+                <li>Countries</li>
+                <li>Places to Stay</li>
+            </ul>
+            <div id="hotels-ul-container">
+                <ul>
+                    <li>Ooty hotels</li>
+                    <li>Munnar hotels</li>
+                    <li>Srinagar hotels</li>
+                    <li>Alleppey hotels</li>
+                    <li>Ahmedabad hotels</li>
+                </ul>
+                <ul>
+                    <li>Hyderabad hotels</li>
+                    <li>Mumbai hotels</li>
+                    <li>Rishīkesh hotels</li>
+                    <li>Shimla hotels</li>
+                    <li>Ayodhya hotels</li>
+                </ul>
+                <ul>
+                    <li>Jaipur hotels</li>
+                    <li>Bangalore hotels</li>
+                    <li>Hampi hotels</li>
+                    <li>Nainital hotels</li>
+                    <li>Kolkata hotels</li>
+                </ul>
+                <ul>
+                    <li>Puri hotels</li>
+                    <li>Udaipur hotels</li>
+                    <li>Pondicherry hotels</li>
+                    <li>Mangalore hotels</li>
+                    <li>Alibaug hotels</li>
+                </ul>
+                <ul>
+                    <li>Cochin hotels</li>
+                    <li>Varanasi hotels</li>
+                    <li>Varkala hotels</li>
+                    <li>Lonavala hotels</li>
+                    <li>Tiruvannāmalai hotels</li>
+                </ul>
+            </div>
+            <div id="travellers-links">
+                <a href="">Countries</a>
+                <a href="">Regions</a>
+                <a href=""> Cities</a>
+                <a href="">Districts</a>
+                <a href="">Airports</a>
+                <a href="">Hotels</a>
+                <a href="">Places of interest</a>
+                <a href="">Holiday Homes</a>
+                <a href="">Apartments</a>
+                <a href="">Resorts</a>
+                <a href="">Villas</a>
+                <a href="">Hostels</a>
+                <a href="">B&Bs</a>
+                <a href="">Guest Houses</a>
+                <a href="">Unique places to stay</a>
+                <a href="">All destinations</a>
+                <a href="">All flight destinations</a>
+                <a href="">All car hire locations</a>
+                <a href="">All holiday destinations</a>
+                <a href="">Guides</a>
+                <a href="">Discover</a>
+                <a href="">Discover monthly stays</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="footer-upper">
+            <ul>
+                <li>
+                    <h4>Support</h4>
+                </li>
+                <li><a href="#">Manage your trips</a></li>
+                <li><a href="#">Contact Customer Service</a></li>
+                <li><a href="#">Safety resource centre</a></li>
+            </ul>
+            <ul>
+                <li>
+                    <h4>Discover</h4>
+                </li>
+                <li><a href="#">Genius loyalty programme</a></li>
+                <li><a href="#">Seasonal and holiday deals</a></li>
+                <li><a href="#">Travel articles </a></li>
+                <li><a href="#">Booking.com for Business</a></li>
+                <li><a href="#">Traveller Review Awards</a></li>
+                <li><a href="#">Car rental</a></li>
+                <li><a href="#">Flight finder</a></li>
+                <li><a href="#">Restaurant reservations</a></li>
+                <li><a href="#">Booking.com for Travel Agents</a></li>
+            </ul>
+            <ul>
+                <li>
+                    <h4>Terms and setting</h4>
+                </li>
+                <li><a href="#">Privacy Notice</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Accessibility Statement</a></li>
+                <li><a href="#">Grievance officer</a></li>
+                <li><a href="#">Modern Slavery Statement</a></li>
+                <li><a href="#">Human Rights Statement  </a></li>
+            </ul>
+            <ul>
+                <li>
+                    <h4>Partners</h4>
+                </li>
+                <li><a href="#">Extrenet Login</a></li>
+                <li><a href="#">Partner help</a></li>
+                <li><a href="#">List your property</a></li>
+                <li><a href="#">Become an affiliate</a></li>
+            </ul>
+            <ul>
+                <li>
+                    <h4>About</h4>
+                </li>
+                <li><a href="#">About Booking.com</a></li>
+                <li><a href="#">How We Work</a></li>
+                <li><a href="#">Sustainability</a></li>
+                <li><a href="#">Press center</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Investor relations</a></li>
+                <li><a href="#">Corporate contact</a></li>
+                <li><a href="#">Content guidelines and</a></li>
+                <li><a href="#">reporting</a></li>
+            </ul>
+        </div>
+        <span id="footer-mid">
+            <img src="./assets/flag.png" alt="">
+            <p>INR</p>
+        </span>
+        <div id="footer-lower">
+            <p>Booking.com is part of Booking Holdings Inc., the world leader in online travel and related services.</p>
+            <p>Copyright © 1996–2026 Booking.com™. All rights reserved.</p>
+            <div id="footer-img-container">
+                <img src="./assets/booking-logo.png" alt="booking">
+                <img src="./assets/priceline-removebg-preview (1).png" alt="priceline">
+                <img id="footer-img" src="./assets/KAYAK-removebg-preview.png" alt="KAYAK">
+                <img src="./assets/agoda-removebg-preview.png" alt="agoda">
+                <img id="footer-img" src="./assets/opentable.png" alt="open">
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

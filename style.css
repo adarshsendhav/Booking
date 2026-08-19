@@ -16,7 +16,7 @@ header {
     flex-direction: column;
     /* justify-content: center; */
     align-items: center;
-    position:relative;
+    position: relative;
 }
 
 #top-bar {
@@ -72,48 +72,49 @@ nav ul {
     gap: 30px;
 }
 
-nav li{
+nav li {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.hero-content{
-    width:80%;
-    height:100%;
-    color:white;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:flex-start;
-    padding:40px;
+.hero-content {
+    width: 80%;
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
     font-size: xx-large;
 }
 
-.hero-content h1{
-    width:100%;
+.hero-content h1 {
+    width: 100%;
 
 }
+
 .hero-content p {
     width: 100%;
     margin: 10;
-    line-height:1.6;
+    line-height: 1.6;
 }
 
-#input-contaniner{
+#input-contaniner {
     width: 85%;
     height: 10%;
-    background-color: goldenrod;  
+    background-color: goldenrod;
     border-radius: 7px;
     display: flex;
     padding: 7px;
     gap: 3px;
     position: absolute;
-    bottom:-35px;
-    
+    bottom: -35px;
+
 }
 
-.input-fields{
+.input-fields {
     width: 30%;
     height: 53px;
     background-color: white;
@@ -123,7 +124,7 @@ nav li{
     border-radius: 5px;
 }
 
-#input-contaniner button{
+#input-contaniner button {
     width: 10%;
     background-color: #003B95;
     color: white;
@@ -134,23 +135,23 @@ nav li{
 
 }
 
-.input-label{
+.input-label {
     display: flex;
     flex-direction: column;
     width: 70%;
 }
 
-.input-label input{
+.input-label input {
     border: none;
     outline: none;
 }
 
-input::placeholder{
+input::placeholder {
     font-weight: bold;
     color: black;
 }
 
-.input-label label{
+.input-label label {
     font-size: smaller;
 }
 
@@ -222,7 +223,7 @@ main {
     border-radius: 5px;
 }
 
-#trip  {
+#trip {
     width: 85%;
     height: auto;
     display: flex;
@@ -243,17 +244,18 @@ main {
 .trip-cards-cont {
     display: flex;
     justify-content: space-between;
+    color: white;
     gap: 11px;
     height: 100%;
     width: 100%;
     margin-top: 15px;
+    position: relative;
 }
 
 .trip-row-container {
     display: flex;
     flex-direction: column;
     justify-content: end;
-    color: white; 
     width: 25%;
     height: 85%;
     border-radius: 10px;
@@ -267,82 +269,92 @@ main {
 }
 
 
-#trip-row-1{
+#trip-row-1 {
     background-image: url('./assets/taj-mahal.jpg');
-   
+
 }
 
-#trip-row-2{
-      background-image: url('./assets/chennai.jpg');
+#trip-row-2 {
+    background-image: url('./assets/chennai.jpg');
 }
 
-#trip-row-3{
-      background-image: url('./assets/hyderabad.jpg');
+#trip-row-3 {
+    background-image: url('./assets/hyderabad.jpg');
 }
 
-#trip-row-4{
-      background-image: url('./assets/puducherry.jpg');
+#trip-row-4 {
+    background-image: url('./assets/puducherry.jpg');
 }
 
-#trip-row-5{
-      background-image: url('./assets/otty.jpg');
+#trip-row-5 {
+    background-image: url('./assets/otty.jpg');
 }
 
-#trip-row-6{
-      background-image: url('./assets/Lonavala.jpg');
-}
-#trip-row-7{
-      background-image: url('./assets/manali.jpg');
+#trip-row-6 {
+    background-image: url('./assets/Lonavala.jpg');
 }
 
-#trip-row-8{
-      background-image: url('./assets/mussoorie.jpg');
+#trip-row-7 {
+    background-image: url('./assets/manali.jpg');
 }
 
-#trip-row-9{
-      background-image: url('./assets/Bengaluru.jpg');
+#trip-row-8 {
+    background-image: url('./assets/mussoorie.jpg');
 }
 
-#trip-row-10{
-      background-image: url('./assets/Gurgaon.jpg');
+#trip-row-9 {
+    background-image: url('./assets/Bengaluru.jpg');
 }
-#trip-row-11{
-      background-image: url('./assets/Pune.jpg');
+
+#trip-row-10 {
+    background-image: url('./assets/Gurgaon.jpg');
 }
-#trip-row-12{
-      background-image: url('./assets/Guwahati.jpg');
+
+#trip-row-11 {
+    background-image: url('./assets/Pune.jpg');
+}
+
+#trip-row-12 {
+    background-image: url('./assets/Guwahati.jpg');
 }
 
 
-#trip button{
+#trip button {
     color: white;
     padding: 17px;
     border: none;
     border-radius: 50%;
 }
 
-.bg-img{
-     background-position: center;
-     background-repeat: no-repeat;
-     background-size: cover;
-     object-fit: fit;
-}  
+.bg-img {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: fit;
+}
 
 
 
-.trip-arrow-btn{
+.trip-arrow-btn {
+    height: 40px;
+    width: 40px;
+    background-color: lightgray;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 40px;
-    width: 40px;
-    border-radius: 50%;
-    cursor: pointer;
-    margin-top: 115px;
     font-size: 18px;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translate(50%, -50%);
+    z-index: 2;
+
 }
 
-#trip-more{
+#trip-more {
     background-color: #003B95;
     color: white;
     padding: 11px 17px;
@@ -355,36 +367,56 @@ main {
     margin-right: 28px;
 }
 
-#browse-property{
+#browse-property {
     height: 50vh;
     width: 85%;
     margin-top: 21px;
     position: relative;
-}   
-#browse-property-conatiuner{
+}
+
+#browse-property-conatiuner {
     width: 100%;
     height: 80%;
     display: flex;
     gap: 11px;
     margin-top: 11px;
+    position: relative;
 }
 
-.browse-property-card{
+.browse-property-card {
     height: 100%;
     width: 33%;
 }
 
-.browse-property-card img{
+.browse-property-card img {
     height: 100%;
     width: 100%;
-    border-radius: 11px;
+    border-radius: 12px;
+}
+
+#browse-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background:lightgrey;
+    color: #333;
+    position: absolute;
+    right: -18px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
 }
 
 
 #unique-properties {
     height: auto;
     width: 85%;
-    margin-top: 21px;
+    margin-top: 30px;
 }
 
 #unique-properties h2,
@@ -397,6 +429,8 @@ main {
     height: 350px;
     display: flex;
     gap: 11px;
+    justify-content: center;
+    align-items: center;
 }
 
 .uni-prop-card {
@@ -404,19 +438,33 @@ main {
     width: 25%;
     box-shadow: 1px 5px 7px 1px rgb(214, 206, 206);
     border-radius: 11px;
+    position: relative;
 }
 
 .uni-props-card-img {
     width: 100%;
     height: 55%;
     border-radius: 11px 11px 0 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-position: center;
+    object-fit: fill;
 }
 
-.uni-props-card-img i {
-    background-color: white;
-    padding: 5px;
-    margin: 7px 0 0 230px;
+.uni-props-card-img .fa-heart {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 38px;
+    height: 38px;
+    background: white;
     border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #222;
+    z-index: 10;
 }
 
 #prop-bg-one {
@@ -424,57 +472,82 @@ main {
     background-repeat: no-repeat;
     background-position: center;
     object-position: center;
-    object-fit:cover ;
+    object-fit: cover;
 }
 
-#prop-bg-one2{
-    background-image: url('./assets/image2.jpg') ;
+#prop-bg-one2 {
+    background-image: url('./assets/image2.jpg');
 }
 
-#prop-bg-one3{
-    background-image: url('./assets/image3.jpg') ;
+#prop-bg-one3 {
+    background-image: url('./assets/image3.jpg');
 }
 
-#prop-bg-one4{
-    background-image: url('./assets/image4.jpg') ;
+#prop-bg-one4 {
+    background-image: url('./assets/image4.jpg');
 }
 
-#prop-bg-one5{
-    background-image: url('./assets/image5.jpg') ;
-}
-#prop-bg-one6{
-    background-image: url('./assets/image6.jpg') ;
-}
-#prop-bg-one7{
-    background-image: url('./assets/image7.jpg') ;
-}
-#prop-bg-one8{
-    background-image: url('./assets/image9.jpg') ;
+#prop-bg-one5 {
+    background-image: url('./assets/image5.jpg');
 }
 
-#prop-bg-one9{
-    background-image: url('./assets/image10.webp') ;
+#prop-bg-one6 {
+    background-image: url('./assets/image6.jpg');
 }
-#prop-bg-one10{
-    background-image: url('./assets/image11.webp') ;
+
+#prop-bg-one7 {
+    background-image: url('./assets/image7.webp');
 }
-#prop-bg-one11{
-    background-image: url('./assets/image12.webp') ;
+
+#prop-bg-one8 {
+    background-image: url('./assets/images8.webp');
 }
-#prop-bg-one12{
-    background-image: url('./assets/image13.webp') ;
+
+#prop-bg-one9 {
+    background-image: url('./assets/image9.webp');
+}
+
+#prop-bg-one10 {
+    background-image: url('./assets/image10.webp');
+}
+
+#prop-bg-one11 {
+    background-image: url('./assets/image11.jpg');
+}
+
+#prop-bg-one12 {
+    background-image: url('./assets/image12.jpg');
 }
 
 
 
 .uni-props-content {
-    width: 100%;
-    height: 45%;
+    width: 93%;
+    height: 40%;
     padding: 7px;
     display: flex;
     flex-direction: column;
     gap: 4px;
     border-radius: 0 0 11px 11px;
+}
+
+.unique-arow-btn {
+    height: 40px;
+    width: 40px;
+    background-color: lightgray;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    position: absolute;
+    right: 0;
+    top: 40%;
+    transform: translate(50%, -50%);
+    z-index: 2;
+
 }
 
 .cont-top {
@@ -537,13 +610,19 @@ main {
 
 .prop-bottom {
     width: 100%;
-    height: 30px;
+    min-height: 30px;
     display: flex;
-    justify-content: end;
+    justify-content: flex-end;
     align-items: center;
-    margin-top: 27px;
-    font-size: small;
+    gap: 4px;
+    margin-top: 15px;
+    padding: 0 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    white-space: nowrap;
+
 }
+
 
 .prop-bottom span {
     text-decoration: line-through;
@@ -706,7 +785,7 @@ footer {
 
 
 #footer-lower p {
-    font-size: small;
+    font-size: bolder;
 }
 
 #footer-img-container {
@@ -714,10 +793,9 @@ footer {
     justify-content: center;
     align-items: center;
     width: 100%;
-
 }
 
 #footer-img-container img {
-    height: 50px;
-    width: 10%;
+    height: 75px;
+    width: auto;
 }
